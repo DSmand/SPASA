@@ -2,7 +2,7 @@
 ### Parametric spatial audio research utility
 
 A Python/PyQt5 research tool for simulating how sound behaves as it travels through connected environments. Synthesises room impulse responses procedurally from parametric room descriptions, applies frequency-dependent material absorption, air absorption (ISO 9613-1), and distance attenuation — then renders your source audio along a drawn path in real time.
-
+<img width="1195" height="776" alt="Screenshot 2026-02-03 at 13 53 06" src="https://github.com/user-attachments/assets/2117ad08-3e82-459f-b9fd-a858da106cc8" />
 ---
 
 ## Quick Start
@@ -11,6 +11,7 @@ A Python/PyQt5 research tool for simulating how sound behaves as it travels thro
 pip install PyQt5 numpy scipy
 python spasa.py
 ```
+
 ---
 
 ## What's Inside
