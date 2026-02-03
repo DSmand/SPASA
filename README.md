@@ -9,16 +9,16 @@ A Python/PyQt5 research tool for simulating how sound behaves as it travels thro
 
 ```bash
 pip install PyQt5 numpy scipy
-python spatial_sound_tool.py
+python spasa.py
 ```
-
+Or double click the alias of a python executable included in the files
 ---
 
 ## What's Inside
 
 | File | Role |
 |---|---|
-| `spatial_sound_tool.py` | PyQt5 GUI — main entry point |
+| `spasa.py` | PyQt5 GUI — main entry point |
 | `acoustics_engine.py` | All signal-processing & simulation logic |
 | `wav_export.py` | Mono 16-bit WAV writer (stdlib only) |
 
