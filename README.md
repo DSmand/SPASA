@@ -11,7 +11,6 @@ A Python/PyQt5 research tool for simulating how sound behaves as it travels thro
 pip install PyQt5 numpy scipy
 python spasa.py
 ```
-Or double click the alias of a python executable included in the files
 ---
 
 ## What's Inside
@@ -21,6 +20,7 @@ Or double click the alias of a python executable included in the files
 | `spasa.py` | PyQt5 GUI — main entry point |
 | `acoustics_engine.py` | All signal-processing & simulation logic |
 | `wav_export.py` | Mono 16-bit WAV writer (stdlib only) |
+| `spasa.app` | MACOS executable - conversions to EXE are on the to do list |
 
 ---
 
